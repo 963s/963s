@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" role="img" aria-labelledby="t">
+  <title id="t">strace: access returns 0, openat returns 4, read on 3 is unfinished</title>
+  <style>
+    text { font: 20px ui-monospace, SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", monospace; fill: #8b8f96; white-space: pre; }
+    .r { fill: #d7dae0; }
+    .x { fill: #e0263c; animation: b 5s ease-in-out infinite; }
+    @keyframes b { 50% { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) { .x { animation: none; } }
+  </style>
+  <rect width="640" height="220" rx="6" fill="#08090b"/>
+  <text x="36" y="74">access("/home/you", R_OK)</text>
+  <text x="562" y="74" class="r">= 0</text>
+  <text x="36" y="118">openat(AT_FDCWD, "/home/you", O_RDONLY)</text>
+  <text x="562" y="118" class="r">= 4</text>
+  <text x="36" y="162">read(<tspan class="x">3</tspan>, &lt;unfinished ...&gt;</text>
+</svg>
